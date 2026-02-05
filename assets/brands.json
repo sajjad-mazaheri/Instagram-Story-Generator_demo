@@ -1,0 +1,17 @@
+{
+    "nike": {
+        "display_name": "Nike",
+        "aliases": ["nike", "نایک", "نایکی", "justdoit"],
+        "file": "assets/logos/nike.png"
+    },
+    "adidas": {
+        "display_name": "Adidas",
+        "aliases": ["adidas", "آدیداس", "اديداس"],
+        "file": "assets/logos/adidas.png"
+    },
+    "zara": {
+        "display_name": "ZARA",
+        "aliases": ["zara", "زارا"],
+        "file": "assets/logos/zara.png"
+    }
+}

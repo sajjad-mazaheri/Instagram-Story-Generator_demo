@@ -1,0 +1,21 @@
+# ModaMaker Dependencies
+# Python 3.10+ required
+
+# Telegram Bot Framework
+aiogram==3.7.0
+
+# Environment Configuration
+python-dotenv==1.0.1
+
+# Image Processing
+Pillow==10.4.0
+
+# Emoji Detection & Parsing
+emoji==2.12.1
+
+# HTTP Client (for Twemoji CDN)
+requests==2.31.0
+
+# RTL Text Support (Persian/Arabic)
+arabic-reshaper==3.0.0
+python-bidi==0.4.2
